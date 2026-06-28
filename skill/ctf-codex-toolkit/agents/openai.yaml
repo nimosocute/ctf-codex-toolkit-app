@@ -1,0 +1,7 @@
+interface:
+  display_name: "CTF Codex Toolkit"
+  short_description: "Solve authorized CTF challenges on Windows"
+  default_prompt: "Use $ctf-codex-toolkit to inspect and solve this authorized CTF challenge."
+
+policy:
+  allow_implicit_invocation: true
